@@ -8,7 +8,7 @@ public class TestTask : ModuleRules
 	{
 		PCHUsage = PCHUsageMode.UseExplicitOrSharedPCHs;
 	
-		PublicDependencyModuleNames.AddRange(new string[] { "Core", "CoreUObject", "Engine", "InputCore" });
+		PublicDependencyModuleNames.AddRange(new string[] { "Core", "CoreUObject", "Engine", "InputCore", "CommonUI", "UMG", "Slate", "SlateCore", "CommonInput" });
 
 		PrivateDependencyModuleNames.AddRange(new string[] {  });
 
